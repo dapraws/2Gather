@@ -259,8 +259,8 @@
 }
 
 .wheel-frame {
-  width: min(600px, 90vw);
-  height: min(600px, 90vw);
+  width: min(1000px, 90vw);
+  height: min(1000px, 90vw);
   border-radius: 50%;
   overflow: hidden;
   box-shadow:

@@ -9,27 +9,35 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
   },
   {
     id: "q2",
-    question: "Which fruit is associated with Apple?",
-    options: ["Banana", "Apple", "Orange"],
-    answer: "Apple",
+    question: "Who is the name of the 2Gather mascot s?",
+    options: ["TwoGe", "Teddy", "Wok"],
+    answer: "TwoGe",
   },
   {
     id: "q3",
-    question: "What do you do in a spin wheel game?",
-    options: ["Spin", "Sleep", "Type"],
-    answer: "Spin",
+    question: "What is 2Gather ?",
+    options: [
+      "A dating app for athletes",
+      "An app to find sports events, make friends, and complete missions",
+      "A food delivery app for gym bros",
+    ],
+    answer: "An app to find sports events, make friends, and complete missions",
   },
   {
     id: "q4",
-    question: "Which one sounds like a fun booth prize?",
-    options: ["Homework", "Stickers", "Traffic"],
-    answer: "Stickers",
+    question: "What happens after you join an event?",
+    options: [
+      "You get a trophy delivered to your house",
+      "Nothing, just show up and vibe",
+      "Your missions get unlocked and you can start completing them",
+    ],
+    answer: "Your missions get unlocked and you can start completing them",
   },
   {
     id: "q5",
-    question: "What does a waitlist invite usually mean?",
-    options: ["Early access", "No access", "Delete your app"],
-    answer: "Early access",
+    question: "Who is the project manager of 2 gather?",
+    options: ["Rans", "Hans", "Yans"],
+    answer: "Hans",
   },
 ];
 
